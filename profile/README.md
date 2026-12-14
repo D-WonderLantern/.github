@@ -1,10 +1,10 @@
 # D-WonderLantern
 
-尼康 **D 系列单反（EXPEED）** 固件研究、QEMU 验证与固件工具的入口。
-现有项目保留在原仓库中，本组织不做迁移，只做索引。
+尼康 **D 系列单反（EXPEED）** 固件研究、QEMU 验证与固件工具的协作入口，由多位研究者共同参与。
+现有项目保留在原仓库中，本组织不做迁移，只做索引与协作入口。
 
-Firmware research, QEMU validation and firmware tools for Nikon **D-series (EXPEED) DSLRs**.
-Existing repositories stay where they are — this organization is an index only.
+An index and collaboration space for Nikon **D-series (EXPEED) DSLR** firmware research, QEMU validation and firmware tools, maintained by multiple contributors.
+Existing repositories stay where they are; this organization is an index and collaboration entry point, not a migration target.
 
 ## QEMU 项目 / QEMU projects
 
@@ -19,6 +19,12 @@ Existing repositories stay where they are — this organization is an index only
 - **[nikon-l-data](https://github.com/LuoStickmin/nikon-l-data)** — 尼康 L 固件（畸变控制数据）容器格式、CRC16 与 XOR 研究。
 - **[nikon-d200-to-e3-evidence](https://github.com/LuoStickmin/nikon-d200-to-e3-evidence)** — D200 至 EXPEED 3 的 Firmware A/B 与 8 字节构建戳证据。
 - **[FAILED_RESEARCHING](https://github.com/LuoStickmin/FAILED_RESEARCHING)** — TIF、AVI 与 640×424 三条否定结论及边界。
+
+## 参与 / Participating
+
+欢迎其他研究者参与本组织的项目。可在相关仓库提交 Issue / PR，或通过组织主页联系维护者；新的 D 系列项目也可以从这里发起。
+
+Contributions are welcome: open an issue or pull request in the relevant repository, or contact the maintainers. New D-series projects can also start here.
 
 ## 相关 / Related
 
