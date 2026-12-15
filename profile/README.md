@@ -1,10 +1,10 @@
 # D-WonderLantern
 
 尼康 **D 系列单反（EXPEED）** 固件研究、QEMU 验证与固件工具的协作入口，由多位研究者共同参与。
-现有项目保留在原仓库中，本组织不做迁移，只做索引与协作入口。
+现有项目保留在原仓库中，本组织不做迁移，只做索引与协作入口；可直接使用的成果以原项目的整理分支挂在组织下。
 
 An index and collaboration space for Nikon **D-series (EXPEED) DSLR** firmware research, QEMU validation and firmware tools, maintained by multiple contributors.
-Existing repositories stay where they are; this organization is an index and collaboration entry point, not a migration target.
+Existing repositories stay where they are; this organization is an index and collaboration entry point, not a migration target. Directly usable results are attached as cleaned branches of their original projects.
 
 ## QEMU 项目 / QEMU projects
 
@@ -14,7 +14,7 @@ Existing repositories stay where they are; this organization is an index and col
 
 ## 固件工具与研究 / Firmware tools & research
 
-- **[Nikon-Expeed-4-and-5-firmware-tool](https://github.com/LuoStickmin/Nikon-Expeed-4-and-5-firmware-tool)** — EXPEED 4/5 固件解包、分析与重打包。
+- **[Nikon-Expeed-4-and-5-firmware-tool（tools 分支）](https://github.com/D-WonderLantern/Nikon-Expeed-4-and-5-firmware-tool/tree/tools)** — 可直接使用的 EXPEED 4/5 固件解包、校验与重打包工具；[原项目及研究记录](https://github.com/LuoStickmin/Nikon-Expeed-4-and-5-firmware-tool)。
 - **[E4_HQ_VID](https://github.com/LuoStickmin/E4_HQ_VID)** — EXPEED 4 多机型高码率视频与菜单标签补丁。
 - **[nikon-l-data](https://github.com/LuoStickmin/nikon-l-data)** — 尼康 L 固件（畸变控制数据）容器格式、CRC16 与 XOR 研究。
 
@@ -30,4 +30,4 @@ Contributions are welcome: open an issue or pull request in the relevant reposit
 
 ---
 
-独立研究项目，与 Nikon 无关联。Nikon、EXPEED 等商标归其各自权利人所有。相关仓库不包含固件、密钥或可刷写镜像。
+独立研究项目，与 Nikon 无关联。Nikon、EXPEED 等商标归其各自权利人所有。相关仓库不包含固件或可刷写镜像。
