@@ -10,7 +10,7 @@ Existing repositories stay where they are; this organization is an index and col
 
 - **[D750-QEMU](https://github.com/LuoStickmin/D750-QEMU)** — D750（EXPEED 4）：QEMU 验证原型、LCD dump。
 - **[D850-QEMU](https://github.com/LuoStickmin/D850-QEMU)** — D850（EXPEED 5）：M-core / A-core 启动链验证原型。
-- - **[D780-QEMU](https://github.com/LuoStickmin/D780-QEMU)** — D780（EXPEED 6）：QEMU 11.1.0 overlay 原型、E6 启动链状态与工具。
+- **[D780-QEMU](https://github.com/LuoStickmin/D780-QEMU)** — D780（EXPEED 6）：QEMU 11.1.0 overlay 原型、E6 启动链状态与工具。
 
 ## 固件工具与研究 / Firmware tools & research
 
