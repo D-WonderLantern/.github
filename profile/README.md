@@ -6,10 +6,6 @@
 An index and collaboration space for Nikon **D-series (EXPEED) DSLR** firmware research, QEMU validation and firmware tools, maintained by multiple contributors.
 Existing repositories stay where they are; this organization is an index and collaboration entry point, not a migration target.
 
-D-WonderLantern 是 [WonderLantern](https://github.com/WonderLantern) 的 D 系列姊妹组织：WonderLantern 聚焦尼康 Z 系列无反，D-WonderLantern 聚焦尼康 D 系列单反。两者共享同一研究理念与协作方式；现有仓库保留在原处。
-
-D-WonderLantern is the D-series sister organization of [WonderLantern](https://github.com/WonderLantern): WonderLantern focuses on Nikon Z-series mirrorless cameras, while D-WonderLantern focuses on Nikon D-series DSLRs. Both share the same research ethos and collaboration approach; existing repositories stay where they are.
-
 ## QEMU 项目 / QEMU projects
 
 - **[D750-QEMU](https://github.com/LuoStickmin/D750-QEMU)** — D750（EXPEED 4）：QEMU 验证原型、LCD dump、1080p 64/60 Mbps 码率补丁。
@@ -30,9 +26,8 @@ D-WonderLantern is the D-series sister organization of [WonderLantern](https://g
 
 Contributions are welcome: open an issue or pull request in the relevant repository, or contact the maintainers. New D-series projects can also start here.
 
-## 相关 / Related
+## 主账号 / Primary account
 
-- **[WonderLantern](https://github.com/WonderLantern)** — 姊妹组织，尼康 Z 系列 QEMU 项目与固件工具（Z5 / Z6 / Z7 / Z8 / Z9 / Z30 / Z6III / Zf / ZR 等）。
 - **[LuoStickmin](https://github.com/LuoStickmin)** — 上述 D 系列与固件工具仓库所在的主账号。
 
 ---
