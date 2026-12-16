@@ -1,4 +1,6 @@
-# D-WonderLantern
+# WonderLantern-D
+
+- 加入我们 Join us **(https://discord.com/invite/uSvUBrf7Qw)**
 
 尼康 **D 系列单反（EXPEED）** 固件研究、QEMU 验证与固件工具的协作入口，由多位研究者共同参与。
 现有项目保留在原仓库中，本组织不做迁移，只做索引与协作入口；可直接使用的成果以原项目的整理分支挂在组织下。
