@@ -8,6 +8,12 @@
 An index and collaboration space for Nikon **D-series (EXPEED) DSLR** firmware research, QEMU validation and firmware tools, maintained by multiple contributors.
 Existing repositories stay where they are; this organization is an index and collaboration entry point, not a migration target. Directly usable results are attached as cleaned branches of their original projects.
 
+## 与 WonderLantern 的关系 / Relationship to WonderLantern
+
+WonderLantern-D 是 [WonderLantern](https://github.com/WonderLantern) 的 D 系列分支（squad），专注尼康 D 系列单反。分开整理是为了让其他人更容易找到对应的工作；名称中的 D 只是强调 DSLR 方向。
+
+WonderLantern-D is the D-series branch (squad) of [WonderLantern](https://github.com/WonderLantern), focused on Nikon D-series DSLRs. Keeping the work separate makes it easier for others to find; the "D" simply highlights the DSLR focus.
+
 ## QEMU 项目 / QEMU projects
 
 - **[D750-QEMU](https://github.com/LuoStickmin/D750-QEMU)** — D750（EXPEED 4）：QEMU 验证原型、LCD dump。
@@ -16,7 +22,7 @@ Existing repositories stay where they are; this organization is an index and col
 
 ## 固件工具与研究 / Firmware tools & research
 
-- **[Nikon-Expeed-4-and-5-firmware-tool（tools 分支）](https://github.com/D-WonderLantern/Nikon-Expeed-4-and-5-firmware-tool/tree/tools)** — 可直接使用的 EXPEED 4/5 固件解包、校验与重打包工具；[原项目及研究记录](https://github.com/LuoStickmin/Nikon-Expeed-4-and-5-firmware-tool)。
+- **[Nikon-Expeed-4-and-5-firmware-tool（tools 分支）](https://github.com/WonderLantern-D/Nikon-Expeed-4-and-5-firmware-tool/tree/tools)** — 可直接使用的 EXPEED 4/5 固件解包、校验与重打包工具；[原项目及研究记录](https://github.com/LuoStickmin/Nikon-Expeed-4-and-5-firmware-tool)。
 - **[E4_HQ_VID](https://github.com/LuoStickmin/E4_HQ_VID)** — EXPEED 4 多机型高码率视频与菜单标签补丁。
 - **[nikon-l-data](https://github.com/LuoStickmin/nikon-l-data)** — 尼康 L 固件（畸变控制数据）容器格式、CRC16 与 XOR 研究。
 
